@@ -1,0 +1,43 @@
+html, body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #aeb6a8;
+}
+
+
+.upper-window{
+    background-color: #e3f1d5;
+    width: 45vw;
+}
+
+.right-window{
+    background-color: #ffffff;
+}
+
+.right-window .skills{
+    margin-left: 45px;
+}
+
+.input-control{
+    border: 1px solid #aeb6a8;
+    border-radius: 2px;
+    margin: 3px;
+    padding: 2px 10px;
+
+}
+
+.text-area-control{
+    border: 1px solid #aeb6a8;
+    border-radius: 2px;
+    margin: 3px;
+    padding: 2px 10px;
+}
+
+.upper-control{
+    background-color: #e3f1d5;
+}
+
+.main-window{
+    width: 45vw;
+}

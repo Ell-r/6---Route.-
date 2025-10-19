@@ -1,0 +1,13 @@
+.main-info-art{
+    margin-top: 135px;
+    flex: 1;
+    width: 100%;
+}
+
+html, body{
+    background-color: #c4c8cc;
+}
+
+.mostPopularArtPage{
+    background-color: #c4c8cc;
+}

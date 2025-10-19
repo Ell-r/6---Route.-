@@ -1,0 +1,40 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #c4c8cc;
+}
+
+.layout-page, .biographyPage {
+    background-color: #c4c8cc;
+}
+
+.main-text{
+    position: absolute;
+    font-size: 3em;
+    top: 20px;
+    left: 40%;
+}
+
+.link-component{
+    margin: 4.6%;
+    margin-top: 20%;
+}
+
+.layout-page nav{
+    gap: 10px;
+}
+
+.layout-page nav a{
+    font-size: 2em;
+    text-decoration: none;
+    color: black;
+    transition: color 0.4s ease;
+}
+
+.layout-page nav a:hover{
+    color: #676767;
+}
+
+
+
+
